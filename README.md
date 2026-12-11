@@ -1,291 +1,267 @@
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=PANJA%20PHANINDRA&fontSize=48&fontColor=ffffff&fontAlignY=42&desc=SOFTWARE%20ENGINEER%20%7C%20PROBLEM%20SOLVER&descSize=16&descAlignY=65&animation=fadeIn" width="100%"/>
-<br/>
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2800&pause=1000&color=56CFE1&center=true&vCenter=true&width=750&lines=I+think+in+logic.+I+build+with+code.;Java+%7C+Spring+Boot+%7C+Microservices;Breaking+Complex+Problems+Into+Simple+Solutions;Building+Systems%2C+Not+Just+Applications;Always+Learning.+Always+Improving." />
-<a href="https://github.com/PanjaPhanindra">
-<img src="https://img.shields.io/badge/GitHub-PanjaPhanindra-181717?style=for-the-badge&logo=github"/>
-</a>
-<a href="https://leetcode.com/u/PanjaPhanindra/">
-<img src="https://img.shields.io/badge/LeetCode-PanjaPhanindra-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
-</a>
-<img src="https://komarev.com/ghpvc/?username=PanjaPhanindra&style=flat-square&color=0e75b6&label=PROFILE+VIEWS"/>
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=PANJA%20PHANINDRA&fontSize=46&fontColor=ffffff&fontAlignY=42&desc=SOFTWARE%20ENGINEER%20%7C%20PROBLEM%20SOLVER&descSize=16&descAlignY=65&animation=fadeIn" width="100%"/>
+
+  <br/>
+
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=2800&pause=1000&color=56CFE1&center=true&vCenter=true&width=750&lines=I+think+in+logic.+I+build+with+code.;Java+%7C+Spring+Boot+%7C+Microservices;Turning+problems+into+practical+solutions.;Always+Learning.+Always+Building." />
+
+  <br/>
+
+  <a href="https://github.com/PanjaPhanindra">
+    <img src="https://img.shields.io/badge/GitHub-PanjaPhanindra-181717?style=for-the-badge&logo=github"/>
+  </a>
+  <a href="https://leetcode.com/u/PanjaPhanindra/">
+    <img src="https://img.shields.io/badge/LeetCode-PanjaPhanindra-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
+  </a>
+
+  <br/><br/>
+
+  <img src="https://komarev.com/ghpvc/?username=PanjaPhanindra&style=flat-square&color=0e75b6&label=PROFILE+VIEWS"/>
 </div>
 
-⸻
+---
 
-01 — WHO AM I?
+## 👨‍💻 01. ABOUT ME
 
-I’m Panja Phanindra, a Computer Science and Engineering undergraduate at Koneru Lakshmaiah Education Foundation (KL University).
+Hi! I'm **Panja Phanindra**, a Computer Science and Engineering undergraduate at **KL University**, passionate about software development and problem-solving.
 
-I am passionate about software engineering, problem-solving and building practical applications.
+I enjoy building backend applications, understanding system architecture, and solving programming challenges.
 
-I enjoy understanding how systems work beyond the code we write — designing APIs, working with databases, developing backend services and solving challenging programming problems.
+- 🎓 B.Tech CSE | 2024–2028
+- 📊 CGPA: **9.63**
+- 💻 Primary Language: Java
+- ⚙️ Interested in Backend Engineering & Microservices
+- 🧠 Practicing Data Structures and Algorithms
+- 🤖 Exploring Artificial Intelligence and Generative AI
 
-My primary engineering focus is Java, Backend Development and Microservices, while exploring Artificial Intelligence and Generative AI.
+### 🎯 CURRENT FOCUS
 
-I don’t want to simply learn technologies. I want to understand where they fit, why they exist and how to use them to build meaningful software.
+| Area | Focus |
+|---|---|
+| Programming | Java, OOP |
+| Problem Solving | Data Structures & Algorithms |
+| Backend | Spring Boot, REST APIs |
+| Architecture | Microservices, Distributed Systems |
+| Database | PostgreSQL, MySQL |
+| AI | Machine Learning, Generative AI |
 
-CURRENT FOCUS
+---
 
-* ☕ Java & Object-Oriented Programming
-* 🧠 Data Structures & Algorithms
-* ⚙️ Spring Boot & Backend Engineering
-* 🏗️ Microservices & Distributed Systems
-* 🗄️ PostgreSQL & Database Design
-* 🤖 Artificial Intelligence & Generative AI
-
-⸻
-
-02 — MY ENGINEERING PHILOSOPHY
+## 💡 02. MY ENGINEERING PHILOSOPHY
 
 <div align="center">
 
-THINK DEEPLY. BUILD CAREFULLY. IMPROVE CONTINUOUSLY.
+### "I believe good engineering starts with understanding, not coding."
 
 </div>
 
-I believe good engineering starts with understanding, not coding.
+Before writing code, I focus on understanding the problem, identifying the logic, and choosing the right approach.
 
-My approach to development:
+| Principle | My Approach |
+|---|---|
+| Understand | Know the problem before solving it. |
+| Think | Find the logic behind the solution. |
+| Design | Choose the right approach and structure. |
+| Build | Write clean and maintainable code. |
+| Debug | Understand and fix the root cause. |
+| Improve | Learn and make the solution better. |
 
-Principle	My Approach
-Understand	Break the problem down before writing code.
-Think	Find the logic behind the solution.
-Design	Choose an appropriate architecture.
-Build	Write clean and maintainable code.
-Debug	Understand why something fails.
-Improve	Optimize and learn from every implementation.
+**Understand first. Code second. Improve always.**
 
-Don’t memorize solutions. Understand the logic behind them. Don’t just build applications. Understand the systems behind them.
+---
 
-⸻
-
-03 — TECHNICAL ARSENAL
-
-I focus on understanding technologies through practical implementation.
+## 🛠️ 03. TECHNICAL SKILLS
 
 <div align="center">
 
-PROGRAMMING LANGUAGES
+### PROGRAMMING LANGUAGES
 
-<img src="https://skillicons.dev/icons?i=java,python,js,html,css" />
+<img src="https://skillicons.dev/icons?i=java,python,js,html,css"/>
 
-BACKEND ENGINEERING
+### BACKEND DEVELOPMENT
 
-<img src="https://skillicons.dev/icons?i=spring,hibernate,maven" />
+<img src="https://skillicons.dev/icons?i=spring,hibernate,maven"/>
 
-DATABASES
+### DATABASES
 
-<img src="https://skillicons.dev/icons?i=postgres,mysql,redis" />
+<img src="https://skillicons.dev/icons?i=postgres,mysql,redis"/>
 
-DEVELOPMENT TOOLS
+### TOOLS & TECHNOLOGIES
 
-<img src="https://skillicons.dev/icons?i=git,github,docker,postman,vscode,idea" />
+<img src="https://skillicons.dev/icons?i=git,github,docker,postman,vscode,idea"/>
 
-CLOUD
+### CLOUD
 
-<img src="https://skillicons.dev/icons?i=aws" />
+<img src="https://skillicons.dev/icons?i=aws"/>
+
 </div>
 
-Additional Technologies & Concepts
+**Additional Technologies:** REST APIs · RabbitMQ · JWT · Spring Security · Eureka · API Gateway · Swagger · JUnit
 
-REST APIs · RabbitMQ · JWT Authentication · Spring Security · Eureka · API Gateway · Swagger · JUnit
+---
 
-⸻
+## 🚀 04. PROJECTS
 
-04 — THINGS I’VE BUILT
+### 🚚 SwiftDispatch
+**Real-Time Logistics Telemetry & Courier Tracking**
 
-I believe projects should demonstrate engineering ability, not just technology usage.
+A logistics management platform developed using Spring Boot Microservices to manage shipments from booking to delivery.
 
-🚚 SwiftDispatch
+**Key Features**
 
-REAL-TIME LOGISTICS TELEMETRY & COURIER TRACKING
+- Microservices-based architecture.
+- Authentication and authorization using JWT.
+- API Gateway for centralized routing.
+- Eureka for service discovery.
+- RabbitMQ for asynchronous communication.
+- PostgreSQL for database management.
+- Shipment booking and tracking.
+- Swagger API documentation.
 
-A distributed logistics management platform built using Spring Boot Microservices.
+**Tech Stack**
 
-Designed to manage the shipment lifecycle, from booking to final delivery, through interconnected backend services.
+`Java` `Spring Boot` `Microservices` `PostgreSQL` `RabbitMQ` `JWT` `Eureka`
 
-ENGINEERING HIGHLIGHTS
-
-* Microservices-based application architecture.
-* Independent authentication, shipment and tracking services.
-* JWT-based authentication and authorization.
-* API Gateway for centralized request routing and security.
-* Eureka for service discovery.
-* RabbitMQ for asynchronous event-driven communication.
-* PostgreSQL for persistent data management.
-* Shipment booking and tracking workflows.
-* Centralized exception handling.
-* Swagger API documentation.
-
-TECH STACK
-
-Java Spring Boot Microservices PostgreSQL RabbitMQ JWT Eureka API Gateway
-
-<div align="left">
 <a href="https://github.com/PanjaPhanindra/Logistics-Project">
-<img src="https://img.shields.io/badge/VIEW%20PROJECT-181717?style=for-the-badge&logo=github"/>
+  <img src="https://img.shields.io/badge/VIEW%20PROJECT-181717?style=for-the-badge&logo=github"/>
 </a>
-</div>
 
-⸻
+---
 
-🌱 FarmConnect
+### 🌱 FarmConnect
+**Direct Farmer-to-Buyer Marketplace**
 
-A DIRECT FARMER-TO-BUYER MARKETPLACE
+A full-stack application connecting farmers directly with buyers, helping simplify agricultural product sales.
 
-A full-stack application designed to help farmers sell agricultural products directly to buyers.
+**Key Features**
 
-ENGINEERING HIGHLIGHTS
+- Admin, Farmer and Buyer roles.
+- Farmer product management.
+- Buyer product discovery.
+- Authentication and authorization.
+- REST API integration.
+- MySQL database integration.
 
-* Admin, Farmer and Buyer roles.
-* Farmer product management.
-* Buyer product discovery.
-* Authentication and authorization.
-* REST API integration.
-* MySQL database integration.
+**Tech Stack**
 
-TECH STACK
+`Java` `Spring Boot` `React.js` `MySQL` `REST APIs`
 
-Java Spring Boot React.js MySQL REST APIs
+---
 
-⸻
+## 🧠 05. PROBLEM SOLVING
 
-🤖 AI & INTELLIGENT APPLICATIONS
+I regularly practice Data Structures and Algorithms using Java to improve my logical thinking and programming skills.
 
-I am interested in building intelligent applications using Machine Learning and Generative AI.
+**Topics I Practice**
 
-My exploration includes:
-
-* Machine Learning fundamentals.
-* Generative AI applications.
-* AI integration with backend systems.
-* Practical applications of intelligent software.
-
-I prefer building an actual solution rather than adding AI to a project just to call it an AI project.
-
-⸻
-
-05 — PROBLEM SOLVING IS MY FOUNDATION
-
-I consider problem-solving one of the most important skills for a software engineer.
-
-I regularly practice Data Structures and Algorithms using Java.
-
-MY PROBLEM-SOLVING ROADMAP
-
-* Arrays & Strings
-* Hashing
-* Two Pointers & Sliding Window
-* Binary Search
-* Stack & Queue
-* Recursion & Backtracking
-* Greedy Algorithms
-* Dynamic Programming
-* Trees & Graphs
+| Category | Concepts |
+|---|---|
+| Basics | Arrays, Strings, Hashing |
+| Searching | Binary Search |
+| Techniques | Two Pointers, Sliding Window |
+| Data Structures | Stack, Queue |
+| Algorithms | Recursion, Backtracking, Greedy |
+| Advanced | Dynamic Programming, Trees, Graphs |
 
 <div align="center">
+
 <a href="https://leetcode.com/u/PanjaPhanindra/">
-<img src="https://img.shields.io/badge/LEETCODE-PANJAPHANINDRA-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
+  <img src="https://img.shields.io/badge/LEETCODE-PANJAPHANINDRA-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
 </a>
+
+<br/><br/>
+
 <img src="https://leetcard.jacoblin.cool/PanjaPhanindra?theme=dark&font=Baloo&ext=contest" width="75%"/>
+
 </div>
 
-⸻
+---
 
-06 — GITHUB ACTIVITY
-
-I use GitHub to document my learning, maintain projects and improve through implementation.
+## 📊 06. GITHUB STATISTICS
 
 <div align="center">
+
 <img width="49%" src="https://github-readme-stats.vercel.app/api?username=PanjaPhanindra&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github"/>
+
 <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=PanjaPhanindra&layout=compact&theme=tokyonight&hide_border=true"/>
+
+<br/>
+
 <img width="75%" src="https://streak-stats.demolab.com?user=PanjaPhanindra&theme=tokyonight&hide_border=true"/>
+
 </div>
 
-⸻
+---
 
-07 — CERTIFICATIONS & LEARNING
-
-Some of the certifications and learning programs I have completed:
-
-* AWS Cloud Practitioner
-* Google AI/ML Virtual Internship — EduSkills
-* Microsoft GitHub Copilot
-* IBM Machine Learning
-* Cisco Python Essentials
-* Meta Front-End Development
-* PostgreSQL for Everybody
-
-⸻
-
-08 — EDUCATION
+## 🏆 07. CERTIFICATIONS
 
 <div align="center">
 
-🎓 KONERU LAKSHMAIAH EDUCATION FOUNDATION
+| Certification | Platform |
+|---|---|
+| AWS Cloud Practitioner | Amazon Web Services |
+| Google AI/ML Virtual Internship | EduSkills |
+| Microsoft GitHub Copilot | Microsoft |
 
-Bachelor of Technology
+</div>
 
-Computer Science and Engineering
+---
+
+## 🎓 08. EDUCATION
+
+<div align="center">
+
+### KONERU LAKSHMAIAH EDUCATION FOUNDATION
+
+**Bachelor of Technology — Computer Science and Engineering**
 
 2024 – 2028
 
+<br/>
+
+| Academic Details | Performance |
+|---|---:|
+| B.Tech CGPA | **9.63** |
+| Intermediate (CBSE Class XII) | **458 / 500** |
+
 </div>
 
-⸻
+---
 
-09 — WHAT’S NEXT?
+## 🎯 09. WHAT I'M WORKING TOWARDS
 
-I don’t want my learning to stop at knowing how to use a framework.
+- Strengthening problem-solving skills through DSA.
+- Building reliable backend applications using Java and Spring Boot.
+- Understanding Microservices and Distributed Systems.
+- Learning System Design and scalable architectures.
+- Exploring practical applications of AI and Generative AI.
 
-I want to understand the engineering principles behind the systems I build.
+---
 
-Direction	Goal
-Problem Solving	Develop strong algorithmic thinking.
-Backend Engineering	Build robust backend applications.
-Distributed Systems	Understand communication between independent services.
-System Design	Learn to design scalable applications.
-Artificial Intelligence	Build practical AI-powered applications.
-Engineering	Develop software that solves real problems.
-
-⸻
-
-10 — BEYOND THE CODE
-
-For me, becoming a better engineer is not just about learning another programming language or framework.
-
-It is about:
-
-* Thinking independently.
-* Approaching unfamiliar problems confidently.
-* Understanding concepts instead of memorizing them.
-* Building projects that demonstrate real skills.
-* Learning from mistakes and improving consistently.
-
-I believe consistency and depth matter more than simply collecting technologies.
-
-⸻
-
-11 — LET’S CONNECT
+## 🤝 10. LET'S CONNECT
 
 <div align="center">
+
 <a href="https://github.com/PanjaPhanindra">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
+
 <a href="https://leetcode.com/u/PanjaPhanindra/">
-<img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
+  <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
 </a>
+
 <a href="https://www.linkedin.com/">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 
-BUILD WITH PURPOSE.
+<br/><br/>
 
-THINK WITH LOGIC.
-
-NEVER STOP IMPROVING.
+### THINK WITH LOGIC.
+### BUILD WITH PURPOSE.
+### KEEP IMPROVING.
 
 <br/>
+
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=110&section=footer"/>
+
 </div>
